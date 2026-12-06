@@ -1,3 +1,4 @@
 - Benchmark run #1: Matrix & Graph thread test verified.
 - Benchmark run #2: Matrix & Graph thread test verified.
 - Benchmark run #3: Matrix & Graph thread test verified.
+- Benchmark run #4: Matrix & Graph thread test verified.
