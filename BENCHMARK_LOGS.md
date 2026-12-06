@@ -98,3 +98,4 @@
 - Benchmark run #98: Matrix & Graph thread test verified.
 - Benchmark run #99: Matrix & Graph thread test verified.
 - Benchmark run #100: Matrix & Graph thread test verified.
+- Benchmark run #101: Parallel vs Sequential thread scaling verified.
