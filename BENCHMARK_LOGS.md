@@ -1818,3 +1818,4 @@
 - Benchmark run #1818: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1819: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1820: Parallel vs Sequential thread scaling verified.
+- Benchmark run #1821: Parallel vs Sequential thread scaling verified.
