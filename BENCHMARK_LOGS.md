@@ -1618,3 +1618,4 @@
 - Benchmark run #1618: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1619: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1620: Parallel vs Sequential thread scaling verified.
+- Benchmark run #1621: Parallel vs Sequential thread scaling verified.
