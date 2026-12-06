@@ -1941,3 +1941,4 @@
 - Benchmark run #1941: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1942: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1943: Parallel vs Sequential thread scaling verified.
+- Benchmark run #1944: Parallel vs Sequential thread scaling verified.
