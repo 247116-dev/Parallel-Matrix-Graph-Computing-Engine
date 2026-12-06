@@ -849,3 +849,4 @@
 - Benchmark run #849: Parallel vs Sequential thread scaling verified.
 - Benchmark run #850: Parallel vs Sequential thread scaling verified.
 - Benchmark run #851: Parallel vs Sequential thread scaling verified.
+- Benchmark run #852: Parallel vs Sequential thread scaling verified.
