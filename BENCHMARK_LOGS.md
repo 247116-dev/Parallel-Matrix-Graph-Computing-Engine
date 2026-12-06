@@ -401,3 +401,4 @@
 - Benchmark run #401: Parallel vs Sequential thread scaling verified.
 - Benchmark run #402: Parallel vs Sequential thread scaling verified.
 - Benchmark run #403: Parallel vs Sequential thread scaling verified.
+- Benchmark run #404: Parallel vs Sequential thread scaling verified.
