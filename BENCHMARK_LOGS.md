@@ -372,3 +372,4 @@
 - Benchmark run #372: Parallel vs Sequential thread scaling verified.
 - Benchmark run #373: Parallel vs Sequential thread scaling verified.
 - Benchmark run #374: Parallel vs Sequential thread scaling verified.
+- Benchmark run #375: Parallel vs Sequential thread scaling verified.
