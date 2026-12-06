@@ -1914,3 +1914,4 @@
 - Benchmark run #1914: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1915: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1916: Parallel vs Sequential thread scaling verified.
+- Benchmark run #1917: Parallel vs Sequential thread scaling verified.
