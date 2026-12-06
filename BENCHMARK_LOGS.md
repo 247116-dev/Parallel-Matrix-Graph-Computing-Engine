@@ -190,3 +190,4 @@
 - Benchmark run #190: Parallel vs Sequential thread scaling verified.
 - Benchmark run #191: Parallel vs Sequential thread scaling verified.
 - Benchmark run #192: Parallel vs Sequential thread scaling verified.
+- Benchmark run #193: Parallel vs Sequential thread scaling verified.
