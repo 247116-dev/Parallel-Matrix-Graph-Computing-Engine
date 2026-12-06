@@ -58,3 +58,4 @@
 - Benchmark run #58: Matrix & Graph thread test verified.
 - Benchmark run #59: Matrix & Graph thread test verified.
 - Benchmark run #60: Matrix & Graph thread test verified.
+- Benchmark run #61: Matrix & Graph thread test verified.
