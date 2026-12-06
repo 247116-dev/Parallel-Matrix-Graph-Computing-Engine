@@ -14,3 +14,4 @@
 - Benchmark run #14: Matrix & Graph thread test verified.
 - Benchmark run #15: Matrix & Graph thread test verified.
 - Benchmark run #16: Matrix & Graph thread test verified.
+- Benchmark run #17: Matrix & Graph thread test verified.
