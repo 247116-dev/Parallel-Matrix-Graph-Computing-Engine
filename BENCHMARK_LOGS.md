@@ -1987,3 +1987,4 @@
 - Benchmark run #1987: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1988: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1989: Parallel vs Sequential thread scaling verified.
+- Benchmark run #1990: Parallel vs Sequential thread scaling verified.
