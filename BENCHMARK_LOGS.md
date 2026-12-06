@@ -1928,3 +1928,4 @@
 - Benchmark run #1928: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1929: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1930: Parallel vs Sequential thread scaling verified.
+- Benchmark run #1931: Parallel vs Sequential thread scaling verified.
