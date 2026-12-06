@@ -1950,3 +1950,4 @@
 - Benchmark run #1950: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1951: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1952: Parallel vs Sequential thread scaling verified.
+- Benchmark run #1953: Parallel vs Sequential thread scaling verified.
