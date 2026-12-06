@@ -1975,3 +1975,4 @@
 - Benchmark run #1975: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1976: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1977: Parallel vs Sequential thread scaling verified.
+- Benchmark run #1978: Parallel vs Sequential thread scaling verified.
