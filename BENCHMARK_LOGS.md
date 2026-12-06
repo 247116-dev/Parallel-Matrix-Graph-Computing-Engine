@@ -1977,3 +1977,4 @@
 - Benchmark run #1977: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1978: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1979: Parallel vs Sequential thread scaling verified.
+- Benchmark run #1980: Parallel vs Sequential thread scaling verified.
