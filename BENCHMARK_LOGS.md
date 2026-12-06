@@ -1936,3 +1936,4 @@
 - Benchmark run #1936: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1937: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1938: Parallel vs Sequential thread scaling verified.
+- Benchmark run #1939: Parallel vs Sequential thread scaling verified.
