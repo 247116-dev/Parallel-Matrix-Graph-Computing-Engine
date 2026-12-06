@@ -1025,3 +1025,4 @@
 - Benchmark run #1025: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1026: Parallel vs Sequential thread scaling verified.
 - Benchmark run #1027: Parallel vs Sequential thread scaling verified.
+- Benchmark run #1028: Parallel vs Sequential thread scaling verified.
